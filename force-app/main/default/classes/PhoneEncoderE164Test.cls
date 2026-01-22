@@ -80,7 +80,7 @@ private class PhoneEncoderE164Test {
         System.assertEquals(1, results.size());
         System.assertEquals('', results[0].phoneE164);
         System.assertEquals(false, results[0].isValid);
-        System.assertEquals('Code pays non supporté: "ZZ"', results[0].errorMessage);
+        System.assertEquals('Code pays non supporté: "' + req.countryISO + '"', results[0].errorMessage);
     }
 
     @isTest
